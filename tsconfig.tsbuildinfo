@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/ActionsTab.tsx","./src/components/CityMapTab.tsx","./src/components/LiveTab.tsx","./src/components/ReportsTab.tsx","./src/components/TrendsTab.tsx","./src/components/ui.tsx","./src/lib/airData.ts","./src/lib/aqi.ts","./src/lib/supabase.ts"],"checkPending":true,"version":"5.9.3"}
